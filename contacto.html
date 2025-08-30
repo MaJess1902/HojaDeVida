@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Hoja de Vida</title>
+    <meta name="title" content="Hoja de Vida">
+    <meta name="description" content="Hoja de Vida de Mariana Santos">
+    <link rel="stylesheet" type="text/css" href="css/estilos1.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/4e8a1a5e98.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <img src="img/HojaDeVidaYo.jpg" alt="Foto de perfil">
+        <h1>Mariana Santos</h1>
+        <p>Desarrolladora Frontend</p>
+
+        <nav>
+            <a href="index.html">Datos</a>
+            <a href="estudios.html">Estudios</a>
+            <a href="experiencia.html">Experiencia Laboral</a>
+            <a href="gustos.html">Gustos</a>
+            <a href="contacto.html"> Contacto</a>
+        </nav>
+    </header>
+
+    <section id="estudios">
+        <h2>Contacto</h2>
+
+        <h1>Formulario</h1>
+        <form action="recibir.php" method="get">
+
+            <label>Nombre:
+                <input type="text" name="Nombre" placeholder="Completos" required autofocus>
+            </label>
+
+
+            <label>Apellidos:
+                <input type="text" name="ape" placeholder="Escribe los dos apellidos" size="25" maxlength="15">
+            </label>
+
+            <label>Localidad:
+                <input type="text" name="localidad" placeholder="Escribe la Localidad" size="18" minlength="2">
+            </label>
+
+            <label>Edad:
+                <input type="number" name="edad" min="18" max="65" id="idEdad">
+            </label>
+
+
+            <label>Contraseña:
+                <input type="password" name="clave">
+            </label>
+
+            <label>Email:
+                <input type="email" name="correo" multiple>
+            </label>
+
+            <label>Teléfono:
+                <input type="tel" name="Telefono">
+            </label>
+
+            <label>País:
+                <select name="pais">
+                    <option value="es">España</option>
+                    <option value="mx">México</option>
+                    <option value="co" selected>Colombia</option>
+                </select>
+            </label>
+
+
+            <label>
+                <input type="checkbox" name="condiciones" value="acepta" checked> Acepto condiciones
+            </label>
+            <br><br>
+
+            <p><input type="reset" value="Borrar"></p>
+            <p><input type="submit" value="Enviar"></p>
+
+        </form>
+    </section>
+
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>📧 mjsc1902@gmail.com</p>
+        <p>📞 +57 3228316606</p>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+    </section>
+    <footer>
+        <p>Hecho con 💻 por Mariana Santos</p>
+    </footer>
